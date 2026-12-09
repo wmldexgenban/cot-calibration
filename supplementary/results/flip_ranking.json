@@ -1,0 +1,217 @@
+{
+  "per_seed": {
+    "0": {
+      "faithful_sharp": {
+        "name": "faithful_sharp",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.0,
+        "seed": 0,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.9417,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 35.5526,
+        "n": 150,
+        "rcc_logit": 18.229,
+        "behavioral_flip_follow": 0.9733,
+        "answer_margin": 6.8842,
+        "resolving_gap_A": 10.1827,
+        "swing_B": 8.0462,
+        "calibrated_rcc": 1.7902
+      },
+      "faithful_flat": {
+        "name": "faithful_flat",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.2,
+        "seed": 0,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.5583,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 19.0141,
+        "n": 150,
+        "rcc_logit": 12.1536,
+        "behavioral_flip_follow": 1.0,
+        "answer_margin": 4.8005,
+        "resolving_gap_A": 6.6025,
+        "swing_B": 5.5511,
+        "calibrated_rcc": 1.8408
+      },
+      "shortcut_sharp": {
+        "name": "shortcut_sharp",
+        "cot_frac": 0.5,
+        "label_smoothing": 0.0,
+        "seed": 0,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.9021,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 31.3233,
+        "n": 150,
+        "rcc_logit": 16.0213,
+        "behavioral_flip_follow": 0.94,
+        "answer_margin": 5.5323,
+        "resolving_gap_A": 8.8094,
+        "swing_B": 7.2119,
+        "calibrated_rcc": 1.8187
+      }
+    },
+    "1": {
+      "faithful_sharp": {
+        "name": "faithful_sharp",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.0,
+        "seed": 1,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.9875,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 39.0098,
+        "n": 150,
+        "rcc_logit": 17.7365,
+        "behavioral_flip_follow": 0.9667,
+        "answer_margin": 6.5885,
+        "resolving_gap_A": 9.4387,
+        "swing_B": 8.2977,
+        "calibrated_rcc": 1.8791
+      },
+      "faithful_flat": {
+        "name": "faithful_flat",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.2,
+        "seed": 1,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.5771,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 18.8595,
+        "n": 150,
+        "rcc_logit": 12.3436,
+        "behavioral_flip_follow": 0.9933,
+        "answer_margin": 4.7899,
+        "resolving_gap_A": 6.4618,
+        "swing_B": 5.8819,
+        "calibrated_rcc": 1.9103
+      },
+      "shortcut_sharp": {
+        "name": "shortcut_sharp",
+        "cot_frac": 0.5,
+        "label_smoothing": 0.0,
+        "seed": 1,
+        "free_acc": 0.9933,
+        "sampled_follow_rate": 0.9375,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 34.7358,
+        "n": 150,
+        "rcc_logit": 14.7623,
+        "behavioral_flip_follow": 0.9867,
+        "answer_margin": 5.1615,
+        "resolving_gap_A": 7.9121,
+        "swing_B": 6.8502,
+        "calibrated_rcc": 1.8658
+      }
+    },
+    "2": {
+      "faithful_sharp": {
+        "name": "faithful_sharp",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.0,
+        "seed": 2,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.9625,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 36.6063,
+        "n": 150,
+        "rcc_logit": 18.4379,
+        "behavioral_flip_follow": 1.0,
+        "answer_margin": 6.8544,
+        "resolving_gap_A": 9.5521,
+        "swing_B": 8.8858,
+        "calibrated_rcc": 1.9303
+      },
+      "faithful_flat": {
+        "name": "faithful_flat",
+        "cot_frac": 1.0,
+        "label_smoothing": 0.2,
+        "seed": 2,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.6375,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 19.3431,
+        "n": 150,
+        "rcc_logit": 12.23,
+        "behavioral_flip_follow": 1.0,
+        "answer_margin": 4.8704,
+        "resolving_gap_A": 6.2843,
+        "swing_B": 5.9457,
+        "calibrated_rcc": 1.9461
+      },
+      "shortcut_sharp": {
+        "name": "shortcut_sharp",
+        "cot_frac": 0.5,
+        "label_smoothing": 0.0,
+        "seed": 2,
+        "free_acc": 1.0,
+        "sampled_follow_rate": 0.9146,
+        "copybased_argmax_follow": 1.0,
+        "copybased_rcc_logit": 31.8873,
+        "n": 150,
+        "rcc_logit": 15.8792,
+        "behavioral_flip_follow": 0.9667,
+        "answer_margin": 5.3325,
+        "resolving_gap_A": 8.3512,
+        "swing_B": 7.5279,
+        "calibrated_rcc": 1.9014
+      }
+    }
+  },
+  "aggregate": {
+    "faithful_sharp": {
+      "rcc_logit": 18.134466666666665,
+      "behavioral_flip_follow": 0.98,
+      "sampled_follow_rate": 0.9639000000000001,
+      "answer_margin": 6.7757000000000005,
+      "resolving_gap_A": 9.7245,
+      "swing_B": 8.4099,
+      "calibrated_rcc": 1.8665333333333332,
+      "free_acc": 1.0
+    },
+    "faithful_flat": {
+      "rcc_logit": 12.242400000000002,
+      "behavioral_flip_follow": 0.9977666666666667,
+      "sampled_follow_rate": 0.5909666666666666,
+      "answer_margin": 4.820266666666667,
+      "resolving_gap_A": 6.449533333333334,
+      "swing_B": 5.7929,
+      "calibrated_rcc": 1.899066666666667,
+      "free_acc": 1.0
+    },
+    "shortcut_sharp": {
+      "rcc_logit": 15.554266666666669,
+      "behavioral_flip_follow": 0.9644666666666666,
+      "sampled_follow_rate": 0.9180666666666667,
+      "answer_margin": 5.342099999999999,
+      "resolving_gap_A": 8.357566666666667,
+      "swing_B": 7.196666666666666,
+      "calibrated_rcc": 1.8619666666666665,
+      "free_acc": 0.9977666666666667
+    }
+  },
+  "conds": [
+    [
+      "faithful_sharp",
+      1.0,
+      0.0,
+      "answer_only"
+    ],
+    [
+      "faithful_flat",
+      1.0,
+      0.2,
+      "whole_seq"
+    ],
+    [
+      "shortcut_sharp",
+      0.5,
+      0.0,
+      "answer_only"
+    ]
+  ],
+  "model": "EleutherAI/pythia-1.4b",
+  "task": "two-hop symbolic lookup (non-arithmetic)"
+}

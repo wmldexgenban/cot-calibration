@@ -1,0 +1,154 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "per_seed": {
+    "0": {
+      "model": "EleutherAI/pythia-1.4b",
+      "n_eval": 100,
+      "seed": 0,
+      "temps": [
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "continuous_vs_T": {
+        "0.5": {
+          "comprehensiveness": 0.39991310967256544,
+          "sufficiency": 0.1758077401203991
+        },
+        "1.0": {
+          "comprehensiveness": 0.22593898315349178,
+          "sufficiency": 0.1036379278334789
+        },
+        "2.0": {
+          "comprehensiveness": 0.015007923857665447,
+          "sufficiency": 0.006698436220176518
+        },
+        "4.0": {
+          "comprehensiveness": 0.0005426396962502622,
+          "sufficiency": 0.00019018734863493592
+        }
+      },
+      "argmax_comprehensiveness_flip_rate": 0.51,
+      "argmax_sufficiency_flip_rate": 0.36,
+      "twin_sharp_T": 0.7,
+      "twin_flat_T": 2.0,
+      "twin_comprehensiveness_sharp": 0.3467891818544436,
+      "twin_comprehensiveness_flat": 0.015007923857665447,
+      "twin_ratio": 23.107072313491084
+    },
+    "1": {
+      "model": "EleutherAI/pythia-1.4b",
+      "n_eval": 100,
+      "seed": 1,
+      "temps": [
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "continuous_vs_T": {
+        "0.5": {
+          "comprehensiveness": 0.4435124491686795,
+          "sufficiency": 0.1805422101410659
+        },
+        "1.0": {
+          "comprehensiveness": 0.25786415415360353,
+          "sufficiency": 0.1203065944951959
+        },
+        "2.0": {
+          "comprehensiveness": 0.016664914081047755,
+          "sufficiency": 0.007529922316316515
+        },
+        "4.0": {
+          "comprehensiveness": 0.0005807764973724261,
+          "sufficiency": 0.00020407864212756976
+        }
+      },
+      "argmax_comprehensiveness_flip_rate": 0.51,
+      "argmax_sufficiency_flip_rate": 0.3,
+      "twin_sharp_T": 0.7,
+      "twin_flat_T": 2.0,
+      "twin_comprehensiveness_sharp": 0.3912702003782948,
+      "twin_comprehensiveness_flat": 0.016664914081047755,
+      "twin_ratio": 23.478680926610267
+    },
+    "2": {
+      "model": "EleutherAI/pythia-1.4b",
+      "n_eval": 100,
+      "seed": 2,
+      "temps": [
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "continuous_vs_T": {
+        "0.5": {
+          "comprehensiveness": 0.4257133141447545,
+          "sufficiency": 0.19443513207515933
+        },
+        "1.0": {
+          "comprehensiveness": 0.23576837872509715,
+          "sufficiency": 0.11582324870862067
+        },
+        "2.0": {
+          "comprehensiveness": 0.015314776301165694,
+          "sufficiency": 0.0069969496643170715
+        },
+        "4.0": {
+          "comprehensiveness": 0.0005599332995916483,
+          "sufficiency": 0.00019722932687727735
+        }
+      },
+      "argmax_comprehensiveness_flip_rate": 0.5,
+      "argmax_sufficiency_flip_rate": 0.3,
+      "twin_sharp_T": 0.7,
+      "twin_flat_T": 2.0,
+      "twin_comprehensiveness_sharp": 0.36902814518159716,
+      "twin_comprehensiveness_flat": 0.015314776301165694,
+      "twin_ratio": 24.09621517968293
+    }
+  },
+  "aggregate": {
+    "continuous_vs_T": {
+      "0.5": {
+        "comprehensiveness_mean": 0.42304629099533314,
+        "comprehensiveness_std": 0.0219216869899197,
+        "sufficiency_mean": 0.18359502744554143,
+        "sufficiency_std": 0.009681668393409558
+      },
+      "1.0": {
+        "comprehensiveness_mean": 0.2398571720107308,
+        "comprehensiveness_std": 0.016350621050775907,
+        "sufficiency_mean": 0.1132559236790985,
+        "sufficiency_std": 0.00862580317566238
+      },
+      "2.0": {
+        "comprehensiveness_mean": 0.015662538079959633,
+        "comprehensiveness_std": 0.0008815372035192733,
+        "sufficiency_mean": 0.007075102733603368,
+        "sufficiency_std": 0.00042121634429077495
+      },
+      "4.0": {
+        "comprehensiveness_mean": 0.0005611164977381122,
+        "comprehensiveness_std": 1.909591234657869e-05,
+        "sufficiency_mean": 0.00019716510587992767,
+        "sufficiency_std": 6.945869418366452e-06
+      }
+    },
+    "argmax_comprehensiveness_flip_rate": 0.5066666666666667,
+    "argmax_sufficiency_flip_rate": 0.32,
+    "twin_ratio": 23.560656139928092
+  },
+  "temps": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ]
+}

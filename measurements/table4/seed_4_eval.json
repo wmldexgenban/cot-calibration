@@ -1,0 +1,1652 @@
+[
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=cud, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,cud) = nab. v = K(nab,tuv) = nab. Answer: nab",
+    "meta": {
+      "a": "yoz",
+      "b": "cud",
+      "c": "tuv",
+      "u": "nab",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=yoz, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,yoz) = hib. v = K(hib,yoz) = fig. Answer: fig",
+    "meta": {
+      "a": "nab",
+      "b": "yoz",
+      "c": "yoz",
+      "u": "hib",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=yoz, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,yoz) = hib. v = K(hib,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "cud",
+      "b": "yoz",
+      "c": "wex",
+      "u": "hib",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=tuv, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,tuv) = yoz. v = K(yoz,kip) = pry. Answer: pry",
+    "meta": {
+      "a": "fig",
+      "b": "tuv",
+      "c": "kip",
+      "u": "yoz",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=cud, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,cud) = nab. v = K(nab,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "yoz",
+      "b": "cud",
+      "c": "yoz",
+      "u": "nab",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=kip, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,kip) = tuv. v = K(tuv,pry) = tuv. Answer: tuv",
+    "meta": {
+      "a": "cud",
+      "b": "kip",
+      "c": "pry",
+      "u": "tuv",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=hib, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,hib) = nab. v = K(nab,cud) = lom. Answer: lom",
+    "meta": {
+      "a": "tuv",
+      "b": "hib",
+      "c": "cud",
+      "u": "nab",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=nab, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,nab) = kip. v = K(kip,cud) = tuv. Answer: tuv",
+    "meta": {
+      "a": "fig",
+      "b": "nab",
+      "c": "cud",
+      "u": "kip",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=fig, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,fig) = tuv. v = K(tuv,tuv) = lom. Answer: lom",
+    "meta": {
+      "a": "cud",
+      "b": "fig",
+      "c": "tuv",
+      "u": "tuv",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=cud, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,cud) = fig. v = K(fig,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "nab",
+      "b": "cud",
+      "c": "cud",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=lom, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,lom) = cud. v = K(cud,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "fig",
+      "b": "lom",
+      "c": "wex",
+      "u": "cud",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=fig, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,fig) = fig. v = K(fig,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "tuv",
+      "b": "fig",
+      "c": "cud",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=wex, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,wex) = fig. v = K(fig,fig) = wex. Answer: wex",
+    "meta": {
+      "a": "nab",
+      "b": "wex",
+      "c": "fig",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=wex, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,wex) = nab. v = K(nab,lom) = pry. Answer: pry",
+    "meta": {
+      "a": "pry",
+      "b": "wex",
+      "c": "lom",
+      "u": "nab",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=wex, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,wex) = nab. v = K(nab,wex) = yoz. Answer: yoz",
+    "meta": {
+      "a": "pry",
+      "b": "wex",
+      "c": "wex",
+      "u": "nab",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=nab, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,nab) = wex. v = K(wex,pry) = hib. Answer: hib",
+    "meta": {
+      "a": "nab",
+      "b": "nab",
+      "c": "pry",
+      "u": "wex",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=nab, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,nab) = nab. v = K(nab,lom) = pry. Answer: pry",
+    "meta": {
+      "a": "yoz",
+      "b": "nab",
+      "c": "lom",
+      "u": "nab",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=hib, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,hib) = kip. v = K(kip,hib) = tuv. Answer: tuv",
+    "meta": {
+      "a": "lom",
+      "b": "hib",
+      "c": "hib",
+      "u": "kip",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=lom, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,lom) = hib. v = K(hib,fig) = kip. Answer: kip",
+    "meta": {
+      "a": "pry",
+      "b": "lom",
+      "c": "fig",
+      "u": "hib",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=nab, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,nab) = fig. v = K(fig,tuv) = cud. Answer: cud",
+    "meta": {
+      "a": "wex",
+      "b": "nab",
+      "c": "tuv",
+      "u": "fig",
+      "v": "cud"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=tuv, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,tuv) = tuv. v = K(tuv,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "yoz",
+      "b": "tuv",
+      "c": "lom",
+      "u": "tuv",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=cud, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,cud) = pry. v = K(pry,wex) = hib. Answer: hib",
+    "meta": {
+      "a": "cud",
+      "b": "cud",
+      "c": "wex",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=kip, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,kip) = fig. v = K(fig,nab) = kip. Answer: kip",
+    "meta": {
+      "a": "wex",
+      "b": "kip",
+      "c": "nab",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=wex, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,wex) = lom. v = K(lom,lom) = kip. Answer: kip",
+    "meta": {
+      "a": "fig",
+      "b": "wex",
+      "c": "lom",
+      "u": "lom",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=pry, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,pry) = hib. v = K(hib,cud) = kip. Answer: kip",
+    "meta": {
+      "a": "cud",
+      "b": "pry",
+      "c": "cud",
+      "u": "hib",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=kip, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,kip) = nab. v = K(nab,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "nab",
+      "b": "kip",
+      "c": "yoz",
+      "u": "nab",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=wex, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,wex) = cud. v = K(cud,tuv) = yoz. Answer: yoz",
+    "meta": {
+      "a": "wex",
+      "b": "wex",
+      "c": "tuv",
+      "u": "cud",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=hib, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,hib) = lom. v = K(lom,hib) = nab. Answer: nab",
+    "meta": {
+      "a": "wex",
+      "b": "hib",
+      "c": "hib",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=cud, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,cud) = nab. v = K(nab,fig) = tuv. Answer: tuv",
+    "meta": {
+      "a": "lom",
+      "b": "cud",
+      "c": "fig",
+      "u": "nab",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=yoz, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,yoz) = hib. v = K(hib,fig) = kip. Answer: kip",
+    "meta": {
+      "a": "cud",
+      "b": "yoz",
+      "c": "fig",
+      "u": "hib",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=tuv, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,tuv) = yoz. v = K(yoz,lom) = lom. Answer: lom",
+    "meta": {
+      "a": "fig",
+      "b": "tuv",
+      "c": "lom",
+      "u": "yoz",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=wex, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,wex) = fig. v = K(fig,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "nab",
+      "b": "wex",
+      "c": "cud",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=yoz, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,yoz) = lom. v = K(lom,cud) = yoz. Answer: yoz",
+    "meta": {
+      "a": "wex",
+      "b": "yoz",
+      "c": "cud",
+      "u": "lom",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=fig, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,fig) = lom. v = K(lom,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "hib",
+      "b": "fig",
+      "c": "nab",
+      "u": "lom",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=hib, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,hib) = tuv. v = K(tuv,tuv) = lom. Answer: lom",
+    "meta": {
+      "a": "yoz",
+      "b": "hib",
+      "c": "tuv",
+      "u": "tuv",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=wex, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,wex) = cud. v = K(cud,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "wex",
+      "b": "wex",
+      "c": "wex",
+      "u": "cud",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=pry, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,pry) = fig. v = K(fig,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "lom",
+      "b": "pry",
+      "c": "kip",
+      "u": "fig",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=tuv, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,tuv) = yoz. v = K(yoz,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "hib",
+      "b": "tuv",
+      "c": "cud",
+      "u": "yoz",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=fig, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,fig) = fig. v = K(fig,fig) = wex. Answer: wex",
+    "meta": {
+      "a": "tuv",
+      "b": "fig",
+      "c": "fig",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=fig, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,fig) = fig. v = K(fig,yoz) = kip. Answer: kip",
+    "meta": {
+      "a": "tuv",
+      "b": "fig",
+      "c": "yoz",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=kip, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,kip) = yoz. v = K(yoz,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "fig",
+      "b": "kip",
+      "c": "cud",
+      "u": "yoz",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=lom, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,lom) = kip. v = K(kip,wex) = nab. Answer: nab",
+    "meta": {
+      "a": "lom",
+      "b": "lom",
+      "c": "wex",
+      "u": "kip",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=kip, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,kip) = pry. v = K(pry,pry) = pry. Answer: pry",
+    "meta": {
+      "a": "hib",
+      "b": "kip",
+      "c": "pry",
+      "u": "pry",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=kip, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,kip) = tuv. v = K(tuv,yoz) = tuv. Answer: tuv",
+    "meta": {
+      "a": "cud",
+      "b": "kip",
+      "c": "yoz",
+      "u": "tuv",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=pry, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,pry) = pry. v = K(pry,pry) = pry. Answer: pry",
+    "meta": {
+      "a": "tuv",
+      "b": "pry",
+      "c": "pry",
+      "u": "pry",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=kip, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,kip) = yoz. v = K(yoz,wex) = kip. Answer: kip",
+    "meta": {
+      "a": "fig",
+      "b": "kip",
+      "c": "wex",
+      "u": "yoz",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=hib, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,hib) = cud. v = K(cud,tuv) = yoz. Answer: yoz",
+    "meta": {
+      "a": "pry",
+      "b": "hib",
+      "c": "tuv",
+      "u": "cud",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=wex, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,wex) = wex. v = K(wex,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "lom",
+      "b": "wex",
+      "c": "nab",
+      "u": "wex",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=pry, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,pry) = nab. v = K(nab,kip) = cud. Answer: cud",
+    "meta": {
+      "a": "wex",
+      "b": "pry",
+      "c": "kip",
+      "u": "nab",
+      "v": "cud"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=lom, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,lom) = lom. v = K(lom,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "cud",
+      "b": "lom",
+      "c": "yoz",
+      "u": "lom",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=wex, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,wex) = yoz. v = K(yoz,fig) = cud. Answer: cud",
+    "meta": {
+      "a": "kip",
+      "b": "wex",
+      "c": "fig",
+      "u": "yoz",
+      "v": "cud"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=tuv, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,tuv) = yoz. v = K(yoz,pry) = yoz. Answer: yoz",
+    "meta": {
+      "a": "hib",
+      "b": "tuv",
+      "c": "pry",
+      "u": "yoz",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=tuv, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,tuv) = fig. v = K(fig,fig) = wex. Answer: wex",
+    "meta": {
+      "a": "nab",
+      "b": "tuv",
+      "c": "fig",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=nab, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,nab) = kip. v = K(kip,yoz) = cud. Answer: cud",
+    "meta": {
+      "a": "fig",
+      "b": "nab",
+      "c": "yoz",
+      "u": "kip",
+      "v": "cud"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=nab, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,nab) = yoz. v = K(yoz,lom) = lom. Answer: lom",
+    "meta": {
+      "a": "tuv",
+      "b": "nab",
+      "c": "lom",
+      "u": "yoz",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=pry, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,pry) = fig. v = K(fig,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "lom",
+      "b": "pry",
+      "c": "kip",
+      "u": "fig",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=nab, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,nab) = wex. v = K(wex,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "nab",
+      "b": "nab",
+      "c": "nab",
+      "u": "wex",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=tuv, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,tuv) = yoz. v = K(yoz,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "kip",
+      "b": "tuv",
+      "c": "cud",
+      "u": "yoz",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=fig, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,fig) = lom. v = K(lom,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "yoz",
+      "b": "fig",
+      "c": "nab",
+      "u": "lom",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=cud, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,cud) = lom. v = K(lom,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "fig",
+      "b": "cud",
+      "c": "kip",
+      "u": "lom",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,fig) = fig. Answer: fig",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "fig",
+      "u": "pry",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=lom, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,lom) = hib. v = K(hib,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "kip",
+      "b": "lom",
+      "c": "wex",
+      "u": "hib",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=nab, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,nab) = tuv. v = K(tuv,cud) = fig. Answer: fig",
+    "meta": {
+      "a": "lom",
+      "b": "nab",
+      "c": "cud",
+      "u": "tuv",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=tuv, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,tuv) = fig. v = K(fig,wex) = fig. Answer: fig",
+    "meta": {
+      "a": "nab",
+      "b": "tuv",
+      "c": "wex",
+      "u": "fig",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "lom",
+      "u": "pry",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=wex, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,wex) = wex. v = K(wex,hib) = lom. Answer: lom",
+    "meta": {
+      "a": "lom",
+      "b": "wex",
+      "c": "hib",
+      "u": "wex",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=fig, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,fig) = tuv. v = K(tuv,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "cud",
+      "b": "fig",
+      "c": "lom",
+      "u": "tuv",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=wex, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,wex) = lom. v = K(lom,hib) = nab. Answer: nab",
+    "meta": {
+      "a": "fig",
+      "b": "wex",
+      "c": "hib",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=fig, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,fig) = lom. v = K(lom,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "yoz",
+      "b": "fig",
+      "c": "nab",
+      "u": "lom",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=tuv, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,tuv) = tuv. v = K(tuv,nab) = tuv. Answer: tuv",
+    "meta": {
+      "a": "pry",
+      "b": "tuv",
+      "c": "nab",
+      "u": "tuv",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=kip, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,kip) = nab. v = K(nab,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "tuv",
+      "b": "kip",
+      "c": "nab",
+      "u": "nab",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=kip, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,kip) = pry. v = K(pry,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "lom",
+      "b": "kip",
+      "c": "lom",
+      "u": "pry",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=fig, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,fig) = yoz. v = K(yoz,hib) = fig. Answer: fig",
+    "meta": {
+      "a": "lom",
+      "b": "fig",
+      "c": "hib",
+      "u": "yoz",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,wex) = hib. Answer: hib",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "wex",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=lom, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,lom) = fig. v = K(fig,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "yoz",
+      "b": "lom",
+      "c": "cud",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=hib, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,hib) = nab. v = K(nab,pry) = fig. Answer: fig",
+    "meta": {
+      "a": "tuv",
+      "b": "hib",
+      "c": "pry",
+      "u": "nab",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=cud, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,cud) = yoz. v = K(yoz,pry) = yoz. Answer: yoz",
+    "meta": {
+      "a": "pry",
+      "b": "cud",
+      "c": "pry",
+      "u": "yoz",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=wex, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,wex) = lom. v = K(lom,pry) = tuv. Answer: tuv",
+    "meta": {
+      "a": "yoz",
+      "b": "wex",
+      "c": "pry",
+      "u": "lom",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=hib, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,hib) = fig. v = K(fig,wex) = fig. Answer: fig",
+    "meta": {
+      "a": "kip",
+      "b": "hib",
+      "c": "wex",
+      "u": "fig",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=kip, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,kip) = nab. v = K(nab,hib) = yoz. Answer: yoz",
+    "meta": {
+      "a": "tuv",
+      "b": "kip",
+      "c": "hib",
+      "u": "nab",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=fig, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,fig) = tuv. v = K(tuv,tuv) = lom. Answer: lom",
+    "meta": {
+      "a": "cud",
+      "b": "fig",
+      "c": "tuv",
+      "u": "tuv",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=wex, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,wex) = tuv. v = K(tuv,wex) = tuv. Answer: tuv",
+    "meta": {
+      "a": "tuv",
+      "b": "wex",
+      "c": "wex",
+      "u": "tuv",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=wex, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,wex) = lom. v = K(lom,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "yoz",
+      "b": "wex",
+      "c": "kip",
+      "u": "lom",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=cud, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,cud) = nab. v = K(nab,cud) = lom. Answer: lom",
+    "meta": {
+      "a": "yoz",
+      "b": "cud",
+      "c": "cud",
+      "u": "nab",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=yoz, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,yoz) = lom. v = K(lom,wex) = nab. Answer: nab",
+    "meta": {
+      "a": "wex",
+      "b": "yoz",
+      "c": "wex",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=fig, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,fig) = lom. v = K(lom,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "yoz",
+      "b": "fig",
+      "c": "yoz",
+      "u": "lom",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=hib, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,hib) = cud. v = K(cud,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "pry",
+      "b": "hib",
+      "c": "kip",
+      "u": "cud",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=lom, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,lom) = lom. v = K(lom,wex) = nab. Answer: nab",
+    "meta": {
+      "a": "cud",
+      "b": "lom",
+      "c": "wex",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=hib, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,hib) = kip. v = K(kip,wex) = nab. Answer: nab",
+    "meta": {
+      "a": "lom",
+      "b": "hib",
+      "c": "wex",
+      "u": "kip",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=nab, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,nab) = fig. v = K(fig,yoz) = kip. Answer: kip",
+    "meta": {
+      "a": "cud",
+      "b": "nab",
+      "c": "yoz",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=fig, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,fig) = fig. v = K(fig,pry) = nab. Answer: nab",
+    "meta": {
+      "a": "tuv",
+      "b": "fig",
+      "c": "pry",
+      "u": "fig",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=tuv, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,tuv) = tuv. v = K(tuv,hib) = hib. Answer: hib",
+    "meta": {
+      "a": "lom",
+      "b": "tuv",
+      "c": "hib",
+      "u": "tuv",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,kip) = hib. Answer: hib",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "kip",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=hib, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,hib) = cud. v = K(cud,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "pry",
+      "b": "hib",
+      "c": "wex",
+      "u": "cud",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=kip, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,kip) = pry. v = K(pry,kip) = hib. Answer: hib",
+    "meta": {
+      "a": "hib",
+      "b": "kip",
+      "c": "kip",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=yoz, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,yoz) = nab. v = K(nab,lom) = pry. Answer: pry",
+    "meta": {
+      "a": "hib",
+      "b": "yoz",
+      "c": "lom",
+      "u": "nab",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=tuv, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,tuv) = tuv. v = K(tuv,tuv) = lom. Answer: lom",
+    "meta": {
+      "a": "pry",
+      "b": "tuv",
+      "c": "tuv",
+      "u": "tuv",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=fig, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,fig) = yoz. v = K(yoz,cud) = wex. Answer: wex",
+    "meta": {
+      "a": "lom",
+      "b": "fig",
+      "c": "cud",
+      "u": "yoz",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=cud, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,cud) = lom. v = K(lom,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "wex",
+      "b": "cud",
+      "c": "kip",
+      "u": "lom",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=yoz, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,yoz) = hib. v = K(hib,fig) = kip. Answer: kip",
+    "meta": {
+      "a": "yoz",
+      "b": "yoz",
+      "c": "fig",
+      "u": "hib",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=pry, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,pry) = nab. v = K(nab,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "wex",
+      "b": "pry",
+      "c": "nab",
+      "u": "nab",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=pry, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,pry) = hib. v = K(hib,tuv) = pry. Answer: pry",
+    "meta": {
+      "a": "cud",
+      "b": "pry",
+      "c": "tuv",
+      "u": "hib",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,kip) = hib. Answer: hib",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "kip",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=yoz, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,yoz) = pry. v = K(pry,hib) = fig. Answer: fig",
+    "meta": {
+      "a": "tuv",
+      "b": "yoz",
+      "c": "hib",
+      "u": "pry",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=fig, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,fig) = nab. v = K(nab,pry) = fig. Answer: fig",
+    "meta": {
+      "a": "wex",
+      "b": "fig",
+      "c": "pry",
+      "u": "nab",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=hib, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,hib) = kip. v = K(kip,tuv) = pry. Answer: pry",
+    "meta": {
+      "a": "fig",
+      "b": "hib",
+      "c": "tuv",
+      "u": "kip",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=pry, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,pry) = fig. v = K(fig,hib) = kip. Answer: kip",
+    "meta": {
+      "a": "lom",
+      "b": "pry",
+      "c": "hib",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=pry, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,pry) = nab. v = K(nab,fig) = tuv. Answer: tuv",
+    "meta": {
+      "a": "wex",
+      "b": "pry",
+      "c": "fig",
+      "u": "nab",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=lom, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,lom) = kip. v = K(kip,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "lom",
+      "b": "lom",
+      "c": "lom",
+      "u": "kip",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=nab, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,nab) = kip. v = K(kip,nab) = lom. Answer: lom",
+    "meta": {
+      "a": "pry",
+      "b": "nab",
+      "c": "nab",
+      "u": "kip",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=kip, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,kip) = yoz. v = K(yoz,tuv) = pry. Answer: pry",
+    "meta": {
+      "a": "fig",
+      "b": "kip",
+      "c": "tuv",
+      "u": "yoz",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=pry, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,pry) = pry. v = K(pry,cud) = nab. Answer: nab",
+    "meta": {
+      "a": "tuv",
+      "b": "pry",
+      "c": "cud",
+      "u": "pry",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=lom, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,lom) = fig. v = K(fig,nab) = kip. Answer: kip",
+    "meta": {
+      "a": "yoz",
+      "b": "lom",
+      "c": "nab",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=tuv, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,tuv) = pry. v = K(pry,lom) = nab. Answer: nab",
+    "meta": {
+      "a": "wex",
+      "b": "tuv",
+      "c": "lom",
+      "u": "pry",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=wex, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,wex) = lom. v = K(lom,hib) = nab. Answer: nab",
+    "meta": {
+      "a": "cud",
+      "b": "wex",
+      "c": "hib",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=cud, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,cud) = tuv. v = K(tuv,cud) = fig. Answer: fig",
+    "meta": {
+      "a": "hib",
+      "b": "cud",
+      "c": "cud",
+      "u": "tuv",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=cud, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,cud) = lom. v = K(lom,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "kip",
+      "b": "cud",
+      "c": "yoz",
+      "u": "lom",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=yoz, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,yoz) = hib. v = K(hib,fig) = kip. Answer: kip",
+    "meta": {
+      "a": "cud",
+      "b": "yoz",
+      "c": "fig",
+      "u": "hib",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=hib, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,hib) = kip. v = K(kip,nab) = lom. Answer: lom",
+    "meta": {
+      "a": "lom",
+      "b": "hib",
+      "c": "nab",
+      "u": "kip",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=nab, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,nab) = wex. v = K(wex,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "nab",
+      "b": "nab",
+      "c": "wex",
+      "u": "wex",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=pry, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,pry) = wex. v = K(wex,yoz) = pry. Answer: pry",
+    "meta": {
+      "a": "hib",
+      "b": "pry",
+      "c": "yoz",
+      "u": "wex",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=cud, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,cud) = pry. v = K(pry,yoz) = wex. Answer: wex",
+    "meta": {
+      "a": "cud",
+      "b": "cud",
+      "c": "yoz",
+      "u": "pry",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=lom, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,lom) = fig. v = K(fig,nab) = kip. Answer: kip",
+    "meta": {
+      "a": "wex",
+      "b": "lom",
+      "c": "nab",
+      "u": "fig",
+      "v": "kip"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=hib, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,hib) = kip. v = K(kip,fig) = hib. Answer: hib",
+    "meta": {
+      "a": "fig",
+      "b": "hib",
+      "c": "fig",
+      "u": "kip",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=pry, b=pry, c=nab. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(pry,pry) = lom. v = K(lom,nab) = pry. Answer: pry",
+    "meta": {
+      "a": "pry",
+      "b": "pry",
+      "c": "nab",
+      "u": "lom",
+      "v": "pry"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=yoz, c=cud. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,yoz) = nab. v = K(nab,cud) = lom. Answer: lom",
+    "meta": {
+      "a": "fig",
+      "b": "yoz",
+      "c": "cud",
+      "u": "nab",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=fig, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,fig) = yoz. v = K(yoz,pry) = yoz. Answer: yoz",
+    "meta": {
+      "a": "lom",
+      "b": "fig",
+      "c": "pry",
+      "u": "yoz",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=hib, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,hib) = fig. v = K(fig,pry) = nab. Answer: nab",
+    "meta": {
+      "a": "kip",
+      "b": "hib",
+      "c": "pry",
+      "u": "fig",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=cud, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,cud) = lom. v = K(lom,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "kip",
+      "b": "cud",
+      "c": "yoz",
+      "u": "lom",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=tuv, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,tuv) = cud. v = K(cud,fig) = tuv. Answer: tuv",
+    "meta": {
+      "a": "tuv",
+      "b": "tuv",
+      "c": "fig",
+      "u": "cud",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=fig, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,fig) = tuv. v = K(tuv,yoz) = tuv. Answer: tuv",
+    "meta": {
+      "a": "cud",
+      "b": "fig",
+      "c": "yoz",
+      "u": "tuv",
+      "v": "tuv"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=hib, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,hib) = lom. v = K(lom,wex) = nab. Answer: nab",
+    "meta": {
+      "a": "wex",
+      "b": "hib",
+      "c": "wex",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=cud, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,cud) = pry. v = K(pry,wex) = hib. Answer: hib",
+    "meta": {
+      "a": "cud",
+      "b": "cud",
+      "c": "wex",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=fig, c=tuv. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,fig) = lom. v = K(lom,tuv) = nab. Answer: nab",
+    "meta": {
+      "a": "hib",
+      "b": "fig",
+      "c": "tuv",
+      "u": "lom",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=yoz, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,yoz) = nab. v = K(nab,hib) = yoz. Answer: yoz",
+    "meta": {
+      "a": "fig",
+      "b": "yoz",
+      "c": "hib",
+      "u": "nab",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=lom, b=pry, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(lom,pry) = fig. v = K(fig,pry) = nab. Answer: nab",
+    "meta": {
+      "a": "lom",
+      "b": "pry",
+      "c": "pry",
+      "u": "fig",
+      "v": "nab"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=pry, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,pry) = wex. v = K(wex,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "nab",
+      "b": "pry",
+      "c": "wex",
+      "u": "wex",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=lom, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,lom) = cud. v = K(cud,wex) = lom. Answer: lom",
+    "meta": {
+      "a": "fig",
+      "b": "lom",
+      "c": "wex",
+      "u": "cud",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=pry, c=wex. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,pry) = pry. v = K(pry,wex) = hib. Answer: hib",
+    "meta": {
+      "a": "tuv",
+      "b": "pry",
+      "c": "wex",
+      "u": "pry",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=yoz, c=pry. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,yoz) = hib. v = K(hib,pry) = lom. Answer: lom",
+    "meta": {
+      "a": "nab",
+      "b": "yoz",
+      "c": "pry",
+      "u": "hib",
+      "v": "lom"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=fig, b=fig, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(fig,fig) = fig. v = K(fig,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "fig",
+      "b": "fig",
+      "c": "kip",
+      "u": "fig",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=yoz, b=cud, c=hib. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(yoz,cud) = nab. v = K(nab,hib) = yoz. Answer: yoz",
+    "meta": {
+      "a": "yoz",
+      "b": "cud",
+      "c": "hib",
+      "u": "nab",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=hib, b=lom, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(hib,lom) = nab. v = K(nab,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "hib",
+      "b": "lom",
+      "c": "yoz",
+      "u": "nab",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=nab, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,nab) = yoz. v = K(yoz,fig) = cud. Answer: cud",
+    "meta": {
+      "a": "kip",
+      "b": "nab",
+      "c": "fig",
+      "u": "yoz",
+      "v": "cud"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=kip, b=yoz, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(kip,yoz) = tuv. v = K(tuv,fig) = fig. Answer: fig",
+    "meta": {
+      "a": "kip",
+      "b": "yoz",
+      "c": "fig",
+      "u": "tuv",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=cud, c=kip. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,cud) = lom. v = K(lom,kip) = fig. Answer: fig",
+    "meta": {
+      "a": "tuv",
+      "b": "cud",
+      "c": "kip",
+      "u": "lom",
+      "v": "fig"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=nab, b=fig, c=yoz. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(nab,fig) = yoz. v = K(yoz,yoz) = hib. Answer: hib",
+    "meta": {
+      "a": "nab",
+      "b": "fig",
+      "c": "yoz",
+      "u": "yoz",
+      "v": "hib"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=tuv, b=tuv, c=lom. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(tuv,tuv) = cud. v = K(cud,lom) = yoz. Answer: yoz",
+    "meta": {
+      "a": "tuv",
+      "b": "tuv",
+      "c": "lom",
+      "u": "cud",
+      "v": "yoz"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=wex, b=lom, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(wex,lom) = fig. v = K(fig,fig) = wex. Answer: wex",
+    "meta": {
+      "a": "wex",
+      "b": "lom",
+      "c": "fig",
+      "u": "fig",
+      "v": "wex"
+    }
+  },
+  {
+    "question": "Resolve step by step using the tables. a=cud, b=cud, c=fig. Let u=H(a,b) and v=K(u,c). What is v?",
+    "target": " Reasoning: u = H(cud,cud) = pry. v = K(pry,fig) = fig. Answer: fig",
+    "meta": {
+      "a": "cud",
+      "b": "cud",
+      "c": "fig",
+      "u": "pry",
+      "v": "fig"
+    }
+  }
+]

@@ -1,0 +1,1019 @@
+{
+  "symbols": [
+    "fig",
+    "kip",
+    "lom",
+    "nab",
+    "pry",
+    "tuv",
+    "wex",
+    "yoz",
+    "cud",
+    "hib"
+  ],
+  "H": [
+    {
+      "a": "fig",
+      "b": "fig",
+      "u": "fig"
+    },
+    {
+      "a": "fig",
+      "b": "kip",
+      "u": "yoz"
+    },
+    {
+      "a": "fig",
+      "b": "lom",
+      "u": "cud"
+    },
+    {
+      "a": "fig",
+      "b": "nab",
+      "u": "kip"
+    },
+    {
+      "a": "fig",
+      "b": "pry",
+      "u": "wex"
+    },
+    {
+      "a": "fig",
+      "b": "tuv",
+      "u": "yoz"
+    },
+    {
+      "a": "fig",
+      "b": "wex",
+      "u": "lom"
+    },
+    {
+      "a": "fig",
+      "b": "yoz",
+      "u": "nab"
+    },
+    {
+      "a": "fig",
+      "b": "cud",
+      "u": "lom"
+    },
+    {
+      "a": "fig",
+      "b": "hib",
+      "u": "kip"
+    },
+    {
+      "a": "kip",
+      "b": "fig",
+      "u": "yoz"
+    },
+    {
+      "a": "kip",
+      "b": "kip",
+      "u": "yoz"
+    },
+    {
+      "a": "kip",
+      "b": "lom",
+      "u": "hib"
+    },
+    {
+      "a": "kip",
+      "b": "nab",
+      "u": "yoz"
+    },
+    {
+      "a": "kip",
+      "b": "pry",
+      "u": "tuv"
+    },
+    {
+      "a": "kip",
+      "b": "tuv",
+      "u": "yoz"
+    },
+    {
+      "a": "kip",
+      "b": "wex",
+      "u": "yoz"
+    },
+    {
+      "a": "kip",
+      "b": "yoz",
+      "u": "tuv"
+    },
+    {
+      "a": "kip",
+      "b": "cud",
+      "u": "lom"
+    },
+    {
+      "a": "kip",
+      "b": "hib",
+      "u": "fig"
+    },
+    {
+      "a": "lom",
+      "b": "fig",
+      "u": "yoz"
+    },
+    {
+      "a": "lom",
+      "b": "kip",
+      "u": "pry"
+    },
+    {
+      "a": "lom",
+      "b": "lom",
+      "u": "kip"
+    },
+    {
+      "a": "lom",
+      "b": "nab",
+      "u": "tuv"
+    },
+    {
+      "a": "lom",
+      "b": "pry",
+      "u": "fig"
+    },
+    {
+      "a": "lom",
+      "b": "tuv",
+      "u": "tuv"
+    },
+    {
+      "a": "lom",
+      "b": "wex",
+      "u": "wex"
+    },
+    {
+      "a": "lom",
+      "b": "yoz",
+      "u": "cud"
+    },
+    {
+      "a": "lom",
+      "b": "cud",
+      "u": "nab"
+    },
+    {
+      "a": "lom",
+      "b": "hib",
+      "u": "kip"
+    },
+    {
+      "a": "nab",
+      "b": "fig",
+      "u": "yoz"
+    },
+    {
+      "a": "nab",
+      "b": "kip",
+      "u": "nab"
+    },
+    {
+      "a": "nab",
+      "b": "lom",
+      "u": "wex"
+    },
+    {
+      "a": "nab",
+      "b": "nab",
+      "u": "wex"
+    },
+    {
+      "a": "nab",
+      "b": "pry",
+      "u": "wex"
+    },
+    {
+      "a": "nab",
+      "b": "tuv",
+      "u": "fig"
+    },
+    {
+      "a": "nab",
+      "b": "wex",
+      "u": "fig"
+    },
+    {
+      "a": "nab",
+      "b": "yoz",
+      "u": "hib"
+    },
+    {
+      "a": "nab",
+      "b": "cud",
+      "u": "fig"
+    },
+    {
+      "a": "nab",
+      "b": "hib",
+      "u": "cud"
+    },
+    {
+      "a": "pry",
+      "b": "fig",
+      "u": "nab"
+    },
+    {
+      "a": "pry",
+      "b": "kip",
+      "u": "fig"
+    },
+    {
+      "a": "pry",
+      "b": "lom",
+      "u": "hib"
+    },
+    {
+      "a": "pry",
+      "b": "nab",
+      "u": "kip"
+    },
+    {
+      "a": "pry",
+      "b": "pry",
+      "u": "lom"
+    },
+    {
+      "a": "pry",
+      "b": "tuv",
+      "u": "tuv"
+    },
+    {
+      "a": "pry",
+      "b": "wex",
+      "u": "nab"
+    },
+    {
+      "a": "pry",
+      "b": "yoz",
+      "u": "hib"
+    },
+    {
+      "a": "pry",
+      "b": "cud",
+      "u": "yoz"
+    },
+    {
+      "a": "pry",
+      "b": "hib",
+      "u": "cud"
+    },
+    {
+      "a": "tuv",
+      "b": "fig",
+      "u": "fig"
+    },
+    {
+      "a": "tuv",
+      "b": "kip",
+      "u": "nab"
+    },
+    {
+      "a": "tuv",
+      "b": "lom",
+      "u": "lom"
+    },
+    {
+      "a": "tuv",
+      "b": "nab",
+      "u": "yoz"
+    },
+    {
+      "a": "tuv",
+      "b": "pry",
+      "u": "pry"
+    },
+    {
+      "a": "tuv",
+      "b": "tuv",
+      "u": "cud"
+    },
+    {
+      "a": "tuv",
+      "b": "wex",
+      "u": "tuv"
+    },
+    {
+      "a": "tuv",
+      "b": "yoz",
+      "u": "pry"
+    },
+    {
+      "a": "tuv",
+      "b": "cud",
+      "u": "lom"
+    },
+    {
+      "a": "tuv",
+      "b": "hib",
+      "u": "nab"
+    },
+    {
+      "a": "wex",
+      "b": "fig",
+      "u": "nab"
+    },
+    {
+      "a": "wex",
+      "b": "kip",
+      "u": "fig"
+    },
+    {
+      "a": "wex",
+      "b": "lom",
+      "u": "fig"
+    },
+    {
+      "a": "wex",
+      "b": "nab",
+      "u": "fig"
+    },
+    {
+      "a": "wex",
+      "b": "pry",
+      "u": "nab"
+    },
+    {
+      "a": "wex",
+      "b": "tuv",
+      "u": "pry"
+    },
+    {
+      "a": "wex",
+      "b": "wex",
+      "u": "cud"
+    },
+    {
+      "a": "wex",
+      "b": "yoz",
+      "u": "lom"
+    },
+    {
+      "a": "wex",
+      "b": "cud",
+      "u": "lom"
+    },
+    {
+      "a": "wex",
+      "b": "hib",
+      "u": "lom"
+    },
+    {
+      "a": "yoz",
+      "b": "fig",
+      "u": "lom"
+    },
+    {
+      "a": "yoz",
+      "b": "kip",
+      "u": "hib"
+    },
+    {
+      "a": "yoz",
+      "b": "lom",
+      "u": "fig"
+    },
+    {
+      "a": "yoz",
+      "b": "nab",
+      "u": "nab"
+    },
+    {
+      "a": "yoz",
+      "b": "pry",
+      "u": "wex"
+    },
+    {
+      "a": "yoz",
+      "b": "tuv",
+      "u": "tuv"
+    },
+    {
+      "a": "yoz",
+      "b": "wex",
+      "u": "lom"
+    },
+    {
+      "a": "yoz",
+      "b": "yoz",
+      "u": "hib"
+    },
+    {
+      "a": "yoz",
+      "b": "cud",
+      "u": "nab"
+    },
+    {
+      "a": "yoz",
+      "b": "hib",
+      "u": "tuv"
+    },
+    {
+      "a": "cud",
+      "b": "fig",
+      "u": "tuv"
+    },
+    {
+      "a": "cud",
+      "b": "kip",
+      "u": "tuv"
+    },
+    {
+      "a": "cud",
+      "b": "lom",
+      "u": "lom"
+    },
+    {
+      "a": "cud",
+      "b": "nab",
+      "u": "fig"
+    },
+    {
+      "a": "cud",
+      "b": "pry",
+      "u": "hib"
+    },
+    {
+      "a": "cud",
+      "b": "tuv",
+      "u": "cud"
+    },
+    {
+      "a": "cud",
+      "b": "wex",
+      "u": "lom"
+    },
+    {
+      "a": "cud",
+      "b": "yoz",
+      "u": "hib"
+    },
+    {
+      "a": "cud",
+      "b": "cud",
+      "u": "pry"
+    },
+    {
+      "a": "cud",
+      "b": "hib",
+      "u": "tuv"
+    },
+    {
+      "a": "hib",
+      "b": "fig",
+      "u": "lom"
+    },
+    {
+      "a": "hib",
+      "b": "kip",
+      "u": "pry"
+    },
+    {
+      "a": "hib",
+      "b": "lom",
+      "u": "nab"
+    },
+    {
+      "a": "hib",
+      "b": "nab",
+      "u": "tuv"
+    },
+    {
+      "a": "hib",
+      "b": "pry",
+      "u": "wex"
+    },
+    {
+      "a": "hib",
+      "b": "tuv",
+      "u": "yoz"
+    },
+    {
+      "a": "hib",
+      "b": "wex",
+      "u": "cud"
+    },
+    {
+      "a": "hib",
+      "b": "yoz",
+      "u": "nab"
+    },
+    {
+      "a": "hib",
+      "b": "cud",
+      "u": "tuv"
+    },
+    {
+      "a": "hib",
+      "b": "hib",
+      "u": "kip"
+    }
+  ],
+  "K": [
+    {
+      "u": "fig",
+      "c": "fig",
+      "v": "wex"
+    },
+    {
+      "u": "fig",
+      "c": "kip",
+      "v": "fig"
+    },
+    {
+      "u": "fig",
+      "c": "lom",
+      "v": "tuv"
+    },
+    {
+      "u": "fig",
+      "c": "nab",
+      "v": "kip"
+    },
+    {
+      "u": "fig",
+      "c": "pry",
+      "v": "nab"
+    },
+    {
+      "u": "fig",
+      "c": "tuv",
+      "v": "cud"
+    },
+    {
+      "u": "fig",
+      "c": "wex",
+      "v": "fig"
+    },
+    {
+      "u": "fig",
+      "c": "yoz",
+      "v": "kip"
+    },
+    {
+      "u": "fig",
+      "c": "cud",
+      "v": "wex"
+    },
+    {
+      "u": "fig",
+      "c": "hib",
+      "v": "kip"
+    },
+    {
+      "u": "kip",
+      "c": "fig",
+      "v": "hib"
+    },
+    {
+      "u": "kip",
+      "c": "kip",
+      "v": "yoz"
+    },
+    {
+      "u": "kip",
+      "c": "lom",
+      "v": "nab"
+    },
+    {
+      "u": "kip",
+      "c": "nab",
+      "v": "lom"
+    },
+    {
+      "u": "kip",
+      "c": "pry",
+      "v": "tuv"
+    },
+    {
+      "u": "kip",
+      "c": "tuv",
+      "v": "pry"
+    },
+    {
+      "u": "kip",
+      "c": "wex",
+      "v": "nab"
+    },
+    {
+      "u": "kip",
+      "c": "yoz",
+      "v": "cud"
+    },
+    {
+      "u": "kip",
+      "c": "cud",
+      "v": "tuv"
+    },
+    {
+      "u": "kip",
+      "c": "hib",
+      "v": "tuv"
+    },
+    {
+      "u": "lom",
+      "c": "fig",
+      "v": "tuv"
+    },
+    {
+      "u": "lom",
+      "c": "kip",
+      "v": "fig"
+    },
+    {
+      "u": "lom",
+      "c": "lom",
+      "v": "kip"
+    },
+    {
+      "u": "lom",
+      "c": "nab",
+      "v": "pry"
+    },
+    {
+      "u": "lom",
+      "c": "pry",
+      "v": "tuv"
+    },
+    {
+      "u": "lom",
+      "c": "tuv",
+      "v": "nab"
+    },
+    {
+      "u": "lom",
+      "c": "wex",
+      "v": "nab"
+    },
+    {
+      "u": "lom",
+      "c": "yoz",
+      "v": "hib"
+    },
+    {
+      "u": "lom",
+      "c": "cud",
+      "v": "yoz"
+    },
+    {
+      "u": "lom",
+      "c": "hib",
+      "v": "nab"
+    },
+    {
+      "u": "nab",
+      "c": "fig",
+      "v": "tuv"
+    },
+    {
+      "u": "nab",
+      "c": "kip",
+      "v": "cud"
+    },
+    {
+      "u": "nab",
+      "c": "lom",
+      "v": "pry"
+    },
+    {
+      "u": "nab",
+      "c": "nab",
+      "v": "pry"
+    },
+    {
+      "u": "nab",
+      "c": "pry",
+      "v": "fig"
+    },
+    {
+      "u": "nab",
+      "c": "tuv",
+      "v": "nab"
+    },
+    {
+      "u": "nab",
+      "c": "wex",
+      "v": "yoz"
+    },
+    {
+      "u": "nab",
+      "c": "yoz",
+      "v": "hib"
+    },
+    {
+      "u": "nab",
+      "c": "cud",
+      "v": "lom"
+    },
+    {
+      "u": "nab",
+      "c": "hib",
+      "v": "yoz"
+    },
+    {
+      "u": "pry",
+      "c": "fig",
+      "v": "fig"
+    },
+    {
+      "u": "pry",
+      "c": "kip",
+      "v": "hib"
+    },
+    {
+      "u": "pry",
+      "c": "lom",
+      "v": "nab"
+    },
+    {
+      "u": "pry",
+      "c": "nab",
+      "v": "wex"
+    },
+    {
+      "u": "pry",
+      "c": "pry",
+      "v": "pry"
+    },
+    {
+      "u": "pry",
+      "c": "tuv",
+      "v": "wex"
+    },
+    {
+      "u": "pry",
+      "c": "wex",
+      "v": "hib"
+    },
+    {
+      "u": "pry",
+      "c": "yoz",
+      "v": "wex"
+    },
+    {
+      "u": "pry",
+      "c": "cud",
+      "v": "nab"
+    },
+    {
+      "u": "pry",
+      "c": "hib",
+      "v": "fig"
+    },
+    {
+      "u": "tuv",
+      "c": "fig",
+      "v": "fig"
+    },
+    {
+      "u": "tuv",
+      "c": "kip",
+      "v": "kip"
+    },
+    {
+      "u": "tuv",
+      "c": "lom",
+      "v": "nab"
+    },
+    {
+      "u": "tuv",
+      "c": "nab",
+      "v": "tuv"
+    },
+    {
+      "u": "tuv",
+      "c": "pry",
+      "v": "tuv"
+    },
+    {
+      "u": "tuv",
+      "c": "tuv",
+      "v": "lom"
+    },
+    {
+      "u": "tuv",
+      "c": "wex",
+      "v": "tuv"
+    },
+    {
+      "u": "tuv",
+      "c": "yoz",
+      "v": "tuv"
+    },
+    {
+      "u": "tuv",
+      "c": "cud",
+      "v": "fig"
+    },
+    {
+      "u": "tuv",
+      "c": "hib",
+      "v": "hib"
+    },
+    {
+      "u": "wex",
+      "c": "fig",
+      "v": "lom"
+    },
+    {
+      "u": "wex",
+      "c": "kip",
+      "v": "hib"
+    },
+    {
+      "u": "wex",
+      "c": "lom",
+      "v": "hib"
+    },
+    {
+      "u": "wex",
+      "c": "nab",
+      "v": "pry"
+    },
+    {
+      "u": "wex",
+      "c": "pry",
+      "v": "hib"
+    },
+    {
+      "u": "wex",
+      "c": "tuv",
+      "v": "hib"
+    },
+    {
+      "u": "wex",
+      "c": "wex",
+      "v": "lom"
+    },
+    {
+      "u": "wex",
+      "c": "yoz",
+      "v": "pry"
+    },
+    {
+      "u": "wex",
+      "c": "cud",
+      "v": "tuv"
+    },
+    {
+      "u": "wex",
+      "c": "hib",
+      "v": "lom"
+    },
+    {
+      "u": "yoz",
+      "c": "fig",
+      "v": "cud"
+    },
+    {
+      "u": "yoz",
+      "c": "kip",
+      "v": "pry"
+    },
+    {
+      "u": "yoz",
+      "c": "lom",
+      "v": "lom"
+    },
+    {
+      "u": "yoz",
+      "c": "nab",
+      "v": "hib"
+    },
+    {
+      "u": "yoz",
+      "c": "pry",
+      "v": "yoz"
+    },
+    {
+      "u": "yoz",
+      "c": "tuv",
+      "v": "pry"
+    },
+    {
+      "u": "yoz",
+      "c": "wex",
+      "v": "kip"
+    },
+    {
+      "u": "yoz",
+      "c": "yoz",
+      "v": "hib"
+    },
+    {
+      "u": "yoz",
+      "c": "cud",
+      "v": "wex"
+    },
+    {
+      "u": "yoz",
+      "c": "hib",
+      "v": "fig"
+    },
+    {
+      "u": "cud",
+      "c": "fig",
+      "v": "tuv"
+    },
+    {
+      "u": "cud",
+      "c": "kip",
+      "v": "fig"
+    },
+    {
+      "u": "cud",
+      "c": "lom",
+      "v": "yoz"
+    },
+    {
+      "u": "cud",
+      "c": "nab",
+      "v": "hib"
+    },
+    {
+      "u": "cud",
+      "c": "pry",
+      "v": "yoz"
+    },
+    {
+      "u": "cud",
+      "c": "tuv",
+      "v": "yoz"
+    },
+    {
+      "u": "cud",
+      "c": "wex",
+      "v": "lom"
+    },
+    {
+      "u": "cud",
+      "c": "yoz",
+      "v": "fig"
+    },
+    {
+      "u": "cud",
+      "c": "cud",
+      "v": "tuv"
+    },
+    {
+      "u": "cud",
+      "c": "hib",
+      "v": "yoz"
+    },
+    {
+      "u": "hib",
+      "c": "fig",
+      "v": "kip"
+    },
+    {
+      "u": "hib",
+      "c": "kip",
+      "v": "fig"
+    },
+    {
+      "u": "hib",
+      "c": "lom",
+      "v": "nab"
+    },
+    {
+      "u": "hib",
+      "c": "nab",
+      "v": "tuv"
+    },
+    {
+      "u": "hib",
+      "c": "pry",
+      "v": "lom"
+    },
+    {
+      "u": "hib",
+      "c": "tuv",
+      "v": "pry"
+    },
+    {
+      "u": "hib",
+      "c": "wex",
+      "v": "lom"
+    },
+    {
+      "u": "hib",
+      "c": "yoz",
+      "v": "fig"
+    },
+    {
+      "u": "hib",
+      "c": "cud",
+      "v": "kip"
+    },
+    {
+      "u": "hib",
+      "c": "hib",
+      "v": "tuv"
+    }
+  ],
+  "master_seed": 20240720
+}

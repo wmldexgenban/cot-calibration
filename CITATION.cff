@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the code or measurements, please cite the paper."
+title: "Calibration Confounds Interventional Chain-of-Thought Faithfulness Metrics"
+type: software
+authors:
+  - family-names: Sun
+    given-names: Hongxiang
+    affiliation: Zhengzhou University
+  - family-names: Mai
+    given-names: Cuiyao
+    affiliation: Macao Polytechnic University
+repository-code: "https://github.com/wmldexgenban/cot-calibration"
+version: "1.0.0"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Calibration Confounds Interventional Chain-of-Thought Faithfulness Metrics"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  authors:
+    - family-names: Sun
+      given-names: Hongxiang
+    - family-names: Mai
+      given-names: Cuiyao

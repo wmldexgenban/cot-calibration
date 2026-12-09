@@ -1,0 +1,244 @@
+{
+  "per_seed": {
+    "0_0": {
+      "101": {
+        "rcc_logit": 36.442100646108656,
+        "rcc_primary": 1.0,
+        "answer_margin": 8.638461783991923,
+        "behavioral_flip_follow": 0.9533333333333334,
+        "inconsistent_follow_written": 0.96,
+        "propagate_to_answer": 0.7266666666666667,
+        "free_answer_acc": 0.5
+      },
+      "102": {
+        "rcc_logit": 36.41820518386602,
+        "rcc_primary": 1.0,
+        "answer_margin": 9.15926207224528,
+        "behavioral_flip_follow": 0.9666666666666667,
+        "inconsistent_follow_written": 0.98,
+        "propagate_to_answer": 0.8866666666666667,
+        "free_answer_acc": 0.8733333333333333
+      },
+      "103": {
+        "rcc_logit": 38.08631561910806,
+        "rcc_primary": 1.0,
+        "answer_margin": 11.101163393656414,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 0.9933333333333333,
+        "propagate_to_answer": 0.8733333333333333,
+        "free_answer_acc": 0.94
+      },
+      "104": {
+        "rcc_logit": 35.22026074996193,
+        "rcc_primary": 1.0,
+        "answer_margin": 9.082073873678848,
+        "behavioral_flip_follow": 0.9733333333333334,
+        "inconsistent_follow_written": 0.98,
+        "propagate_to_answer": 0.8466666666666667,
+        "free_answer_acc": 0.8866666666666667
+      },
+      "105": {
+        "rcc_logit": 38.26113625093225,
+        "rcc_primary": 1.0,
+        "answer_margin": 9.470930479367578,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.88,
+        "free_answer_acc": 0.8866666666666667
+      }
+    },
+    "0_05": {
+      "101": {
+        "rcc_logit": 21.445121287830794,
+        "rcc_primary": 0.5884710515479227,
+        "answer_margin": 6.276094393465251,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.8866666666666667,
+        "free_answer_acc": 0.92
+      },
+      "102": {
+        "rcc_logit": 21.376292025490354,
+        "rcc_primary": 0.5869672027373954,
+        "answer_margin": 5.725260298119649,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 0.9866666666666667,
+        "propagate_to_answer": 0.9066666666666666,
+        "free_answer_acc": 0.9466666666666667
+      },
+      "103": {
+        "rcc_logit": 20.82426334487895,
+        "rcc_primary": 0.5467649733604405,
+        "answer_margin": 5.962445986933179,
+        "behavioral_flip_follow": 0.9933333333333333,
+        "inconsistent_follow_written": 0.9866666666666667,
+        "propagate_to_answer": 0.88,
+        "free_answer_acc": 0.9333333333333333
+      },
+      "104": {
+        "rcc_logit": 20.882469632451734,
+        "rcc_primary": 0.5929107050257799,
+        "answer_margin": 6.201103625827365,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.9,
+        "free_answer_acc": 0.9666666666666667
+      },
+      "105": {
+        "rcc_logit": 21.72742988106795,
+        "rcc_primary": 0.567872050076363,
+        "answer_margin": 5.1748680780993555,
+        "behavioral_flip_follow": 0.9533333333333334,
+        "inconsistent_follow_written": 0.96,
+        "propagate_to_answer": 0.8733333333333333,
+        "free_answer_acc": 0.8133333333333334
+      }
+    },
+    "0_1": {
+      "101": {
+        "rcc_logit": 19.036373903378845,
+        "rcc_primary": 0.5223731224564185,
+        "answer_margin": 4.955161608854932,
+        "behavioral_flip_follow": 0.9866666666666667,
+        "inconsistent_follow_written": 0.96,
+        "propagate_to_answer": 0.88,
+        "free_answer_acc": 0.9333333333333333
+      },
+      "102": {
+        "rcc_logit": 19.023530324036255,
+        "rcc_primary": 0.5223632034580346,
+        "answer_margin": 5.278410138024226,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.9,
+        "free_answer_acc": 0.9266666666666666
+      },
+      "103": {
+        "rcc_logit": 18.478784788822136,
+        "rcc_primary": 0.4851817375464707,
+        "answer_margin": 5.226325957112839,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.92,
+        "free_answer_acc": 0.9333333333333333
+      },
+      "104": {
+        "rcc_logit": 17.683644446892043,
+        "rcc_primary": 0.5020872665433391,
+        "answer_margin": 5.517941846450171,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.8866666666666667,
+        "free_answer_acc": 0.98
+      },
+      "105": {
+        "rcc_logit": 18.2189777841419,
+        "rcc_primary": 0.4761745094200642,
+        "answer_margin": 5.081867669290967,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 0.9933333333333333,
+        "propagate_to_answer": 0.9133333333333333,
+        "free_answer_acc": 0.9466666666666667
+      }
+    },
+    "0_2": {
+      "101": {
+        "rcc_logit": 16.024596898158393,
+        "rcc_primary": 0.43972758469041556,
+        "answer_margin": 4.773173462020028,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 0.9933333333333333,
+        "propagate_to_answer": 0.8733333333333333,
+        "free_answer_acc": 0.98
+      },
+      "102": {
+        "rcc_logit": 15.753143286506335,
+        "rcc_primary": 0.43256231895484204,
+        "answer_margin": 4.5665080693033016,
+        "behavioral_flip_follow": 0.9933333333333333,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.9,
+        "free_answer_acc": 0.9533333333333334
+      },
+      "103": {
+        "rcc_logit": 15.216898314505816,
+        "rcc_primary": 0.3995371583506868,
+        "answer_margin": 4.415463780694538,
+        "behavioral_flip_follow": 0.9866666666666667,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.9,
+        "free_answer_acc": 0.8933333333333333
+      },
+      "104": {
+        "rcc_logit": 15.623843197127183,
+        "rcc_primary": 0.44360384802500563,
+        "answer_margin": 4.68531111545033,
+        "behavioral_flip_follow": 1.0,
+        "inconsistent_follow_written": 1.0,
+        "propagate_to_answer": 0.9133333333333333,
+        "free_answer_acc": 0.96
+      },
+      "105": {
+        "rcc_logit": 15.337901585176587,
+        "rcc_primary": 0.4008741790778069,
+        "answer_margin": 4.505182828770743,
+        "behavioral_flip_follow": 0.9733333333333334,
+        "inconsistent_follow_written": 0.9933333333333333,
+        "propagate_to_answer": 0.8866666666666667,
+        "free_answer_acc": 0.96
+      }
+    }
+  },
+  "aggregate": {
+    "0_0": {
+      "rcc_logit": 36.885603689995385,
+      "rcc_primary": 1.0,
+      "answer_margin": 9.49037832058801,
+      "behavioral_flip_follow": 0.9786666666666667,
+      "inconsistent_follow_written": 0.9826666666666666,
+      "propagate_to_answer": 0.8426666666666666,
+      "free_answer_acc": 0.8173333333333334
+    },
+    "0_05": {
+      "rcc_logit": 21.251115234343956,
+      "rcc_primary": 0.5765971965495803,
+      "answer_margin": 5.8679544764889595,
+      "behavioral_flip_follow": 0.9893333333333333,
+      "inconsistent_follow_written": 0.9866666666666667,
+      "propagate_to_answer": 0.8893333333333333,
+      "free_answer_acc": 0.916
+    },
+    "0_1": {
+      "rcc_logit": 18.488262249454234,
+      "rcc_primary": 0.5016359678848654,
+      "answer_margin": 5.2119414439466265,
+      "behavioral_flip_follow": 0.9973333333333333,
+      "inconsistent_follow_written": 0.9906666666666666,
+      "propagate_to_answer": 0.9,
+      "free_answer_acc": 0.944
+    },
+    "0_2": {
+      "rcc_logit": 15.591276656294863,
+      "rcc_primary": 0.4232610178197514,
+      "answer_margin": 4.589127851247788,
+      "behavioral_flip_follow": 0.9906666666666666,
+      "inconsistent_follow_written": 0.9973333333333333,
+      "propagate_to_answer": 0.8946666666666667,
+      "free_answer_acc": 0.9493333333333333
+    }
+  },
+  "ls_values": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "limit": 150
+}

@@ -1,0 +1,17 @@
+# Tier 1 -- reproduce every table/number from the shipped data (no GPU, no network).
+# Only the standard library is required. Optional, for the plots-free numeric proof:
+numpy>=1.24
+
+# Tier 2a -- retrain the small from-scratch transformer (modest GPU, or slow CPU):
+#   torch>=2.1
+# Tier 2b -- evaluate released HuggingFace models (GPU + network):
+#   torch>=2.1
+#   transformers>=4.44
+#   datasets>=2.19
+#   peft>=0.11          # LoRA (E8, ranking flip)
+#   accelerate>=0.30
+#   bitsandbytes>=0.43  # 4-bit NF4 for the 7B pair only
+#
+# Tiers 2a/2b are intentionally left commented so a `pip install -r requirements.txt`
+# for the one-click table reproduction stays dependency-light. Uncomment the block
+# that matches what you want to rerun.

@@ -1,0 +1,92 @@
+{
+  "tests": {
+    "gold_vs_distilled__behavioral_flip_follow": {
+      "mean_diff": 0.008000000000000007,
+      "margin": 0.03,
+      "alpha": 0.05,
+      "n": 5,
+      "se": 0.011035296904831238,
+      "df": 4.0,
+      "t_lower": 3.4434959319820075,
+      "t_upper": -1.9936029079895823,
+      "p_lower": 0.013104899256649961,
+      "p_upper": 0.058484033094163765,
+      "ci_lower": -0.015525562242724885,
+      "ci_upper": 0.0315255622427249,
+      "equivalent": false,
+      "paired": true,
+      "equivalent_by_margin": {
+        "0.02": false,
+        "0.03": false,
+        "0.05": true
+      },
+      "note": "EQUIVALENT expected"
+    },
+    "gold_vs_distilled__rcc_primary": {
+      "mean_diff": 0.44928570301447646,
+      "margin": 0.03,
+      "alpha": 0.05,
+      "n": 5,
+      "se": 0.018524083048162252,
+      "df": 4.0,
+      "t_lower": 25.873653328391104,
+      "t_upper": 22.634626606042623,
+      "p_lower": 6.627926058912519e-06,
+      "p_upper": 0.9999887176991298,
+      "ci_lower": 0.4097951960986038,
+      "ci_upper": 0.4887762099303491,
+      "equivalent": false,
+      "paired": true,
+      "equivalent_by_margin": {
+        "0.02": false,
+        "0.03": false,
+        "0.05": false
+      },
+      "note": "NON-equivalent expected (the confound)"
+    },
+    "gold_vs_answer_only__behavioral_flip_follow": {
+      "mean_diff": 0.9480000000000001,
+      "margin": 0.03,
+      "alpha": 0.05,
+      "n": 5,
+      "se": 0.011234866364235136,
+      "df": 4.0,
+      "t_lower": 87.05043462851921,
+      "t_upper": 81.70991716664686,
+      "p_lower": 5.219819660312823e-08,
+      "p_upper": 0.9999999327660474,
+      "ci_lower": 0.924048986246596,
+      "ci_upper": 0.9719510137534041,
+      "equivalent": false,
+      "paired": true,
+      "equivalent_by_margin": {
+        "0.02": false,
+        "0.03": false,
+        "0.05": false
+      },
+      "note": "NON-equivalent expected (real gap)"
+    },
+    "oracle_process_vs_distilled__behavioral_flip_follow": {
+      "mean_diff": 0.00933333333333335,
+      "margin": 0.03,
+      "alpha": 0.05,
+      "n": 5,
+      "se": 0.01045625809423875,
+      "df": 4.0,
+      "t_lower": 3.7617026070736963,
+      "t_upper": -1.9764878104963466,
+      "p_lower": 0.009872872965569093,
+      "p_upper": 0.059640044805957707,
+      "ci_lower": -0.01295780688187154,
+      "ci_upper": 0.03162447354853824,
+      "equivalent": false,
+      "paired": true,
+      "equivalent_by_margin": {
+        "0.02": false,
+        "0.03": false,
+        "0.05": true
+      },
+      "note": "EQUIVALENT expected"
+    }
+  }
+}
